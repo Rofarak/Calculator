@@ -1,3 +1,7 @@
+from calculator.divide.divide import divide
+from calculator.multiply.multiply import multiply
+from calculator.add.add import add
+from calculator.subtract.subtract import subtract
 
 print(f"{'-' * 10} Калькулятор {'-' * 10}")
 print("'0' - чтобы выйти"
@@ -20,7 +24,7 @@ while True:
     elif choice == 2:
         first_num = float(input("Введите первое число:"))
         second_num = float(input("Введите второе число:"))
-        print(f"Результат: ", substract(first_num, second_num))
+        print(f"Результат: ", subtract(first_num, second_num))
 
     elif choice == 3:
         first_num = float(input("Введите первое число:"))

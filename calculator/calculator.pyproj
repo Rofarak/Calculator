@@ -5,8 +5,7 @@
     <ProjectGuid>00e0d2f2-41dd-42cc-9f70-9eecc2da4c61</ProjectGuid>
     <ProjectHome>.</ProjectHome>
     <StartupFile>calculator.py</StartupFile>
-    <SearchPath>
-    </SearchPath>
+    <SearchPath>subtract;multiply;divide;add</SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
     <Name>calculator</Name>
