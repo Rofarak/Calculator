@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-from .add import add
-=======
-
->>>>>>> feature/menu
+﻿from .add import add
