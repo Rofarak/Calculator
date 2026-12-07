@@ -1,7 +1,7 @@
-from calculator.divide.divide import divide
-from calculator.multiply.multiply import multiply
-from calculator.add.add import add
-from calculator.subtract.subtract import subtract
+from divide.divide import divide
+from multiply.multiply import multiply
+from add.add import add
+from subtract.subtract import subtract
 
 print(f"{'-' * 10} Калькулятор {'-' * 10}")
 print("'0' - чтобы выйти"
