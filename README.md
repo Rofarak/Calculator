@@ -1,2 +1,1 @@
-# Calculator
-education
+﻿# Calculator Project

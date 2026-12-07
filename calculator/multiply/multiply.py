@@ -1,2 +1,2 @@
-def multiply(a, b):
+def miltiply(a, b):
     return a * b
