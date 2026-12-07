@@ -1,13 +1,3 @@
-from os import read
-from tkinter import SE
-def add():
-    None
-def substract():
-    None
-def multiply():
-    None
-def divid(first_num):
-    None
 
 print(f"{'-' * 10} Калькулятор {'-' * 10}")
 print("'0' - чтобы выйти"
@@ -21,6 +11,7 @@ while True:
 
     if choice == 0:
         break
+
     elif choice == 1:
         first_num = float(input("Введите первое число:"))
         second_num = float(input("Введите второе число:"))
