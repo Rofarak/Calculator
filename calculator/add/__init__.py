@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-﻿from .add import add
+from .add import add
 =======
-﻿
+
 >>>>>>> feature/menu
