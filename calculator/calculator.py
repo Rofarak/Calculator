@@ -30,5 +30,5 @@ while True:
     elif choice == 4:
         first_num = float(input("Введите первое число:"))
         second_num = float(input("Введите второе число:"))
-        print(f"Результат: ", divid(first_num, second_num))
+        print(f"Результат: ", divide(first_num, second_num))
 
